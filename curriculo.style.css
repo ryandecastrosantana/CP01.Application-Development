@@ -1,0 +1,161 @@
+/* Fundo geral */
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+background-color:#0f172a;
+color:#e2e8f0;
+margin:0;
+text-align:center;
+}
+
+/* Cabeçalho */
+
+header{
+background:#020617;
+padding:40px;
+}
+
+/* Nome */
+
+h1{
+font-size:36px;
+margin:0;
+color:#38bdf8;
+}
+
+/* Títulos das seções */
+
+h2{
+color:#38bdf8;
+margin-top:40px;
+}
+
+/* Texto */
+
+p{
+font-size:18px;
+line-height:1.6;
+width:70%;
+margin:auto;
+}
+
+/* Seções */
+
+section{
+margin:40px;
+}
+
+/* Listas */
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+background:#1e293b;
+margin:10px auto;
+padding:12px;
+width:60%;
+border-radius:8px;
+}
+
+/* Foto */
+
+img{
+margin-top:20px;
+border-radius:100px;
+border:3px solid #38bdf8;
+}
+
+/* Tabela */
+
+table{
+margin:auto;
+border-collapse:collapse;
+margin-top:20px;
+background:#1e293b;
+}
+
+th,td{
+border:1px solid #334155;
+padding:10px;
+}
+
+th{
+background:#334155;
+color:white;
+}
+
+/* Links */
+
+a{
+color:#38bdf8;
+text-decoration:none;
+font-weight:bold;
+}
+
+a:hover{
+color:#f43f5e;
+}
+
+/* Linha separadora */
+
+hr{
+border:1px solid #1e293b;
+width:80%;
+}
+
+/* Rodapé */
+
+footer{
+margin-top:40px;
+padding:20px;
+background:#020617;
+}
+/* Container dos cards */
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+margin-top:30px;
+}
+
+/* Card */
+
+.card{
+background:#1e293b;
+width:260px;
+padding:20px;
+border-radius:10px;
+text-align:center;
+transition:0.3s;
+border:1px solid #334155;
+}
+
+/* Título do card */
+
+.card strong{
+display:block;
+font-size:18px;
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+/* Texto do card */
+
+.card p{
+font-size:14px;
+line-height:1.4;
+}
+
+/* Animação */
+
+.card:hover{
+transform:translateY(-8px);
+background:#38bdf8;
+color:#020617;
+box-shadow:0px 10px 20px rgba(0,0,0,0.5);
+}
